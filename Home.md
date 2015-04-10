@@ -46,6 +46,12 @@ Now you have all files and you can start to edit things. For example, you have e
 
 `git add intro.tex theory.pdf`
 
+Or if you are as lazy as me, type:
+ 
+ `git add *`
+
+Then
+
 `git commit -m "edited intro.tex and added theory.pdf"`
 
 `git push origin master`
@@ -94,3 +100,25 @@ See more detailed instruction:
   https://help.github.com/articles/be-social/
 
   https://help.github.com/articles/using-pull-requests/
+
+#Ignore List
+If you are a lazy guys like me and keep using "git add *", you can setup a ignore list to ignore some files, like creating a file in your gihup main directory, like .gitignore, which have the following contents:
+
+     ` ## Core latex/pdflatex auxiliary files:`
+
+     `*.aux`
+
+     `*.lof`
+
+     `*.log`
+
+     `*.lot`
+
+     `*.fls`
+
+     `*.out`
+
+     `*.toc`
+
+And tell the git about this list:
+ ` git config --global core.excludesfile ./GIT_DIRECTORY/.gitignore_global`
