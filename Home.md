@@ -70,7 +70,7 @@ Or simply use one line:
 
 If you want to checkout the update sfrom the main repo (the one you fork), set up the remote-url first, like:
 
-`  git remote add upstream git@githup.com:JeffersonLab/e08014-paper`
+`  git remote add upstream git@githup.com:JeffersonLab/XGT2`
 
 Now fetch the changes:
 
@@ -85,7 +85,7 @@ OK, now you have done all your work, committed all changes on your own repo, and
 
 Go to the webpate on your repo, e.g:
 
-  https://github.com/USERNAME/e08014-paper
+  https://github.com/USERNAME/XGT2
 
 Then on the right panel, you should see an item "Pull Request". Follow the instruction to submit the request. The admin (which should be Zhihong Ye), will check the change and see whether there is any conflicts, and determine what should be updated to the main repo. (Once approved, I haven't check whether other people will be noticed about the change or not. But you should receive an mail if you "watch" and "star" the main repo).
 
