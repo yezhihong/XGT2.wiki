@@ -23,7 +23,7 @@ Detailed instruction is here:
 
   https://help.github.com/articles/fork-a-repo/
 
-#Make a copy to your local PC:
+#Make a copy to your local PC (I suggest you start from here within a new directory):
 
 Assuming you use a terminal and work through SSH, create a directory where you want to store the files on the repo, go to this directory, and type in the command in the terminal:
 
@@ -54,13 +54,25 @@ Then
 
 `git commit -m "edited intro.tex and added theory.pdf"`
 
+Or what I did most of time is this (but you need to point out which editor github is calling):
+
+`git commit -a`
+
+It will open up a editor window and you can add comments and choose files you want to upload. Then,
+
 `git push origin master`
+
+Or if you have only one brand, simply type:
+
+ `git push`
 
 With these three lines of commands, you should be able to upload your change to the server. If you want to make sure you have committed everything, type:
 
 `git status`
 
-and see what is missing.
+and see what is missing. To check the different version between your local files and ones on the github, type
+
+`git diff`
 
 #Update from repo
 
@@ -73,6 +85,8 @@ If you have two more people working on the same repo, or you have been working t
 Or simply use one line:
 
   `git pull origin master`
+
+If you have only one branch, just type `git pull`
 
 If you want to checkout the update sfrom the main repo (the one you fork), set up the remote-url first, like:
 
